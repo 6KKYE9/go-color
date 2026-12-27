@@ -80,4 +80,3 @@ func printUsage(out io.Writer) {
 
 颜色支持 #rgb / #rrggbb / rgb(r,g,b) / hsl(h,s%,l%) 形式。`)
 }
-

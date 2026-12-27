@@ -173,9 +173,9 @@ func (c HSL) ToRGB() RGB {
 		}
 	}
 	return RGB{
-		R: uint8(hv(h + 1.0/3) * 255),
+		R: uint8(hv(h+1.0/3) * 255),
 		G: uint8(hv(h) * 255),
-		B: uint8(hv(h - 1.0/3) * 255),
+		B: uint8(hv(h-1.0/3) * 255),
 	}
 }
 
@@ -243,4 +243,3 @@ func Parse(s string) (RGB, error) {
 	}
 	return RGB{}, fmt.Errorf("认不出这个颜色: %q", s)
 }
-
